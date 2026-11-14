@@ -1,6 +1,6 @@
 # Transformer Encoder From Scratch — Project Wiki
 
-> **Project scope:** A PyTorch **Transformer encoder trained from scratch for binary sentiment classification**. This is a decoder-only, next-token-generating LLM. Real-data experiments reuse MiniLM tokenization and a frozen token-embedding matrix; the encoder and classifier are custom modules.
+> **Project scope:** A PyTorch **Transformer encoder trained from scratch for binary sentiment classification**. This is an encoder-only, next-token-generating LLM.**A new small GPT-style decoder-only model will be built from scratch in the next iteration** . Real-data experiments reuse MiniLM tokenization and a frozen token-embedding matrix; the encoder and classifier are custom modules.
 
 ## Start here
 
