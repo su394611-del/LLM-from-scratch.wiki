@@ -12,4 +12,3 @@ These are proposals, **not current features**:
 8. Explore a **separate** generative-LM project (causal decoder, next-token objective, autoregressive inference) if the goal is really LLM-from-scratch.
 9. Consider GPU mixed precision, gradient accumulation, DDP or FSDP only after testing and verifying each path.
 10. A new small GPT-style decoder-only model will be built from scratch in the next iteration.
-   Do not imply these are already part of the repository.
