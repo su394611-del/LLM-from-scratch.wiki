@@ -39,8 +39,8 @@ flowchart LR
 
 ## Source code
 
-The main entry point is [`transformer_from_scratch.py`](../blob/main/transformer_from_scratch.py) in the code repository. The Wiki is a documentation companion; place executable source files in the main code repository, not only in the Wiki.
+The main entry point is [`transformer_from_scratch.py`](https://github.com/su394611-del/LLM-from-scratch/blob/main/transformer_from_scratch.py) in the code repository. The Wiki is a documentation companion; place executable source files in the main code repository, not only in the Wiki.
 
 ## Repository contents
 
-`transformer_from_scratch.py` (original implementation), `README.md` (original project notes), `transformer_from_scratch_requirements.txt` (original dependency list), `requirements.txt` (install-friendly copy), `.gitignore`, `docs/mermaid/` (editable diagrams), `wiki/` (Wiki source pages), and `scripts/` (publication helpers).
+`transformer_from_scratch.py` is the Python entry point, `requirements.txt` lists dependencies, and `docs/` contains the GitHub Pages source. The Wiki stores its Markdown and Mermaid diagrams in the separate Wiki repository.
